@@ -1,0 +1,10 @@
+{
+  "name": "hcom-hud",
+  "version": "0.1.0",
+  "description": "Show this hcom agent's handle, status and unread count above the prompt, and the hcom roster in a /hcom pane",
+  "author": { "name": "Craig Earley" },
+  "license": "MIT",
+  "repository": "https://github.com/cearley/hcom-hud",
+  "homepage": "https://github.com/cearley/hcom-hud",
+  "types": "./types/index.d.ts"
+}

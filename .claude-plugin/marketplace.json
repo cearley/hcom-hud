@@ -1,0 +1,6 @@
+{
+  "name": "hcom-hud",
+  "description": "hcom agent status for Claude Code: a band above the prompt and a /hcom roster pane",
+  "owner": { "name": "Craig Earley" },
+  "plugins": [{ "name": "hcom-hud", "source": "./" }]
+}
